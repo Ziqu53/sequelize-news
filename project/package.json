@@ -3,13 +3,19 @@
   "version": "1.0.0",
   "description": "Вариант 1. Новостной портал: Category 1:N Article (Next.js + Sequelize)",
   "main": "models/index.js",
-  "type": "commonjs",
   "scripts": {
     "seed": "node seed.js",
     "queries": "node queries.js",
-    "start": "node seed.js && node queries.js"
+    "start": "node seed.js && node queries.js",
+    "dev": "next dev",
+    "build": "next build",
+    "serve": "next start",
+    "test": "node --test test/*.test.js"
   },
   "dependencies": {
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "sequelize": "^6.37.5",
     "sqlite3": "^5.1.7"
   }

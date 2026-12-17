@@ -1,6 +1,4 @@
-const { sequelize, Category, Article, syncModels } = require('./models');
-
-async function main() {
+async function seed({ Category, Article, syncModels }, print = console.log) {
   await syncModels({ force: true });
 
   const categories = await Category.bulkCreate([
@@ -43,15 +41,20 @@ async function main() {
     },
   ]);
 
-  console.log('Категории:', categories.map((c) => `${c.id} — ${c.name}`).join(', '));
-  console.log('Статьи созданы: 5');
+  print('Категории:', categories.map((c) => `${c.id} — ${c.name}`).join(', '));
+  print('Статьи созданы: 5');
 }
 
-main()
-  .catch((err) => {
-    console.error('Ошибка seed:', err);
-    process.exitCode = 1;
-  })
-  .finally(async () => {
-    await sequelize.close();
-  });
+module.exports = seed;
+
+if (require.main === module) {
+  const store = require('./models');
+  seed(store)
+    .catch((err) => {
+      console.error('Ошибка seed:', err);
+      process.exitCode = 1;
+    })
+    .finally(async () => {
+      await store.sequelize.close();
+    });
+}

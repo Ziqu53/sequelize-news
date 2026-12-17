@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" fill="#15211e">
+<defs>
+<pattern id="tone" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><circle cx="3.5" cy="3.5" r="1.8" fill="#ac9afc"/></pattern>
+<clipPath id="screen"><rect x="-94" y="-183" width="188" height="366" rx="25"/></clipPath>
+</defs>
+<path d="M0 0H960V540H0Z" fill="#ad9afa"/>
+<path d="M0 373Q154 496 329 297T703 65Q857 65 960 135V540H0Z" fill="#5147c6"/>
+<path d="M0 411Q154 524 332 335T710 97Q855 97 960 174V540H0Z" fill="url(#tone)"/>
+<g transform="rotate(-16 485 271)" fill="none" stroke="#fffaf0" stroke-width="3">
+<ellipse cx="486" cy="266" rx="429" ry="134"/>
+<ellipse cx="486" cy="266" rx="454" ry="166"/>
+<circle cx="113" cy="201" r="13" fill="#fffaf0"/>
+<circle cx="807" cy="383" r="11" fill="#fffaf0"/>
+</g>
+<g transform="translate(397 274) rotate(-17)">
+ <rect x="-96" y="-193" width="218" height="393" rx="37"/>
+ <rect x="-106" y="-197" width="216" height="394" rx="38" stroke="#15211e" stroke-width="5" fill="#fffaf0"/>
+ <g clip-path="url(#screen)">
+  <rect x="-94" y="-183" width="188" height="366" fill="#fc754e"/>
+  <circle cx="82" cy="141" r="226" fill="#5147c6"/>
+  <circle cx="82" cy="158" r="176" fill="#ad9afa"/>
+  <circle cx="82" cy="161" r="139" fill="#15211e"/>
+  <circle cx="82" cy="173" r="93" fill="#fffaf0"/>
+  <circle cx="82" cy="176" r="67" fill="#fc754e"/>
+ </g>
+ <rect x="-94" y="-183" width="188" height="366" rx="25" stroke="#15211e" stroke-width="5" fill="none"/>
+ <rect x="-34" y="-175" width="68" height="16" rx="8"/>
+</g>
+<g transform="translate(563 276) rotate(15)">
+ <rect x="-118" y="-191" width="224" height="395" rx="38"/>
+ <rect x="-110" y="-198" width="221" height="396" rx="38" fill="#fc754e" stroke="#15211e" stroke-width="6"/>
+ <path d="M-102 62L103 -132V-80L-102 115ZM-102 127L103 -68V-43L-102 151Z" fill="#fffaf0" opacity=".28"/>
+ <rect x="-94" y="-181" width="128" height="142" rx="30" fill="#fffaf0" stroke="#15211e" stroke-width="5"/>
+ <g id="lens"><circle cx="-56" cy="-143" r="29"/><circle cx="-56" cy="-143" r="18" fill="#5147c6"/><circle cx="-56" cy="-143" r="11"/><circle cx="-47" cy="-152" r="5" fill="#fffaf0"/></g>
+ <use href="#lens" y="66"/>
+ <use href="#lens" x="52" y="33"/>
+ <circle cx="0" cy="-156" r="10" fill="#fc754e"/>
+ <circle cx="0" cy="-64" r="6"/>
+ <rect x="107" y="-83" width="9" height="62" rx="4"/>
+</g>
+<path d="M0 -1Q0 0 1 0Q0 0 0 1Q0 0 -1 0Q0 0 0 -1Z" transform="translate(748 154) scale(47)" fill="#fffaf0"/>
+<path d="M0 -1Q0 0 1 0Q0 0 0 1Q0 0 -1 0Q0 0 0 -1Z" transform="translate(799 99) scale(19)" fill="#fffaf0"/>
+<path d="M0 -1Q0 0 1 0Q0 0 0 1Q0 0 -1 0Q0 0 0 -1Z" transform="translate(186 285) scale(38)" fill="#fffaf0"/>
+</svg>

@@ -1,3 +1,8 @@
 node_modules/
-database.sqlite
+database.sqlite*
 *.log
+.next/
+out/
+.env*
+.DS_Store
+
